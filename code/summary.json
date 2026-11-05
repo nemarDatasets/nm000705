@@ -1,0 +1,12 @@
+{
+  "id": "mendeley_ybk48nnr9z",
+  "cid": "mendeley:ybk48nnr9z",
+  "format": "nirs",
+  "n_selected": 64,
+  "n_ok": 64,
+  "n_fail": 0,
+  "subjects": 64,
+  "hours": 24.045,
+  "rt_all": true,
+  "converter_commit": "ef4cd3353d"
+}

@@ -1,0 +1,28 @@
+{
+  "Name": "fNIRS and SCR data of high- and low-trait-anxiety (HTA/LTA) groups",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "ming, xianchao"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/ybk48nnr9z",
+    "https://data.mendeley.com/datasets/ybk48nnr9z"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "ef4cd3353d",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17632/ybk48nnr9z",
+      "URL": "https://data.mendeley.com/datasets/ybk48nnr9z"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}
