@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS and SCR data of high- and low-trait-anxiety (HTA/LTA) groups",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 64 participants grouped by high or low trait anxiety (HTA/LTA), with accompanying skin conductance response (SCR) recordings in the source release. This copy provides the raw continuous-wave intensity data (730 and 850 nm) converted to BIDS-NIRS (SNIRF format), with participant group labels and stimulus events. The SCR BIOPAC files are not converted and remain available from the original Mendeley Data release.",
-  "methods_description": "Raw continuous-wave fNIRS intensity recordings at 730 and 850 nm were converted from Homer .nirs (MATLAB) files to SNIRF 1.1 without filtering, resampling, or rescaling. Conversion was verified by re-reading the output files and comparing samples, time vectors, and channel lists with the source. Probe layouts are 2-D only. Events come from the Homer s matrix.",
+  "title": "fNIRS and skin conductance in high and low trait anxiety (Ming 2023)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants grouped by high and low trait anxiety (HTA and LTA), converted to BIDS-NIRS in SNIRF format. Recordings are raw continuous-wave intensity at 730 and 850 nm, totalling about 24 hours. Simultaneous skin conductance (SCR) recordings exist in the original release but are not converted here.",
+  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 730 and 850 nm and stored as Homer .nirs files, then converted to SNIRF 1.1 without filtering or resampling. Skin conductance was recorded with BIOPAC in .acq files and left unconverted. Optode positions are a flat 2-D layout.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,20 +14,18 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "trait anxiety"
     },
     {
-      "term": "skin conductance response"
+      "term": "skin conductance"
     },
     {
       "term": "Anxiety",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "Galvanic Skin Response",
@@ -58,12 +56,18 @@
     "nirs"
   ],
   "sizes": [
-    "721 MB (65 files)"
+    "1.33 GB (67 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".rar",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "source_hash": "fa28f809e294712eed1594a6e2c755e00f069df5b7a77c7fdbe7c928183ba998"
+  "source_hash": "8e901ba1b511de53c968ddebf0b585ce9c29515fa260781472f1ac141936bc01"
 }
