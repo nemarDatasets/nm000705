@@ -1,0 +1,18 @@
+{
+ "id": "mendeley_ybk48nnr9z",
+ "cid": "mendeley:ybk48nnr9z",
+ "decision": "convert",
+ "reason": "",
+ "family": "homer_nirs",
+ "fam_order": "2",
+ "hours": "24.05",
+ "participants": "unknown",
+ "format": "nirs",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.68",
+ "n_files": "2",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/ybk48nnr9z",
+ "title": "the fNIRS and SCR data of HTA and LTA groups"
+}

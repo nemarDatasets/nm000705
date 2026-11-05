@@ -1,0 +1,3164 @@
+{
+  "id": "mendeley_ybk48nnr9z",
+  "cid": "mendeley:ybk48nnr9z",
+  "format": "nirs",
+  "formats_seen": {
+    "nirs": 64,
+    "duplicates_by_fingerprint": 0,
+    "added_from_listing": 0,
+    "listing_copies": 0
+  },
+  "n_selected": 64,
+  "recordings": [
+    {
+      "bids": "sub-h1/nirs/sub-h1_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14614,
+      "n_times_out": 14614,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14614,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1269.727273,
+      "events_min_onset_s": 65.36363636,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1328.55,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h10/nirs/sub-h10_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 16292,
+      "n_times_out": 16292,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16292,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1430.272727,
+      "events_min_onset_s": 240.6363636,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1481.09,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h11/nirs/sub-h11_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15568,
+      "n_times_out": 15568,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15568,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1353.363636,
+      "events_min_onset_s": 159.5454545,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1415.27,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h12/nirs/sub-h12_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15264,
+      "n_times_out": 15264,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15264,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1337.272727,
+      "events_min_onset_s": 113.5454545,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1387.64,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h13/nirs/sub-h13_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15188,
+      "n_times_out": 15188,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15188,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1316.363636,
+      "events_min_onset_s": 125.2727273,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1380.73,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h14/nirs/sub-h14_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15447,
+      "n_times_out": 15447,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15447,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1288.363636,
+      "events_min_onset_s": 98.09090909,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1404.27,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h15/nirs/sub-h15_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14830,
+      "n_times_out": 14830,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14830,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1301.454545,
+      "events_min_onset_s": 121.0909091,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1348.18,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h16/nirs/sub-h16_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14210,
+      "n_times_out": 14210,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14210,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1244.545455,
+      "events_min_onset_s": 97.45454545,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1291.82,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h17/nirs/sub-h17_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14302,
+      "n_times_out": 14302,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14302,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1247.727273,
+      "events_min_onset_s": 74.90909091,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1300.18,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h18/nirs/sub-h18_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15682,
+      "n_times_out": 15682,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15682,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1375.363636,
+      "events_min_onset_s": 168.8181818,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1425.64,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h19/nirs/sub-h19_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14875,
+      "n_times_out": 14875,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14875,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1299.818182,
+      "events_min_onset_s": 112.7272727,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1352.27,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h2/nirs/sub-h2_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14754,
+      "n_times_out": 14754,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14754,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1249.454545,
+      "events_min_onset_s": 74.90909091,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1341.27,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h20/nirs/sub-h20_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15130,
+      "n_times_out": 15130,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15130,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1320.181818,
+      "events_min_onset_s": 125.2727273,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1375.45,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h21/nirs/sub-h21_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15601,
+      "n_times_out": 15601,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15601,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1361.363636,
+      "events_min_onset_s": 136.9090909,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1418.27,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h22/nirs/sub-h22_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14661,
+      "n_times_out": 14661,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14661,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1281.181818,
+      "events_min_onset_s": 92.63636364,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1332.82,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h23/nirs/sub-h23_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14606,
+      "n_times_out": 14606,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14606,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1286.636364,
+      "events_min_onset_s": 119.3636364,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1327.82,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h24/nirs/sub-h24_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15154,
+      "n_times_out": 15154,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15154,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1316.727273,
+      "events_min_onset_s": 123.1818182,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1377.64,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h25/nirs/sub-h25_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14911,
+      "n_times_out": 14911,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14911,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1290.636364,
+      "events_min_onset_s": 101.4545455,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1355.55,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h26/nirs/sub-h26_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14734,
+      "n_times_out": 14734,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14734,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1277.727273,
+      "events_min_onset_s": 87.45454545,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1339.45,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h27/nirs/sub-h27_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15950,
+      "n_times_out": 15950,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15950,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1373.909091,
+      "events_min_onset_s": 148.4545455,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1450.0,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h28/nirs/sub-h28_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15586,
+      "n_times_out": 15586,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15586,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1341.090909,
+      "events_min_onset_s": 145.9090909,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1416.91,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h29/nirs/sub-h29_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14474,
+      "n_times_out": 14474,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14474,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1270.636364,
+      "events_min_onset_s": 116.7272727,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1315.82,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h3/nirs/sub-h3_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14067,
+      "n_times_out": 14067,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14067,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1224.454545,
+      "events_min_onset_s": 93.45454545,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1278.82,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h30/nirs/sub-h30_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15874,
+      "n_times_out": 15874,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15874,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1373.727273,
+      "events_min_onset_s": 144.6363636,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1443.09,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h31/nirs/sub-h31_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15406,
+      "n_times_out": 15406,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15406,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1347.727273,
+      "events_min_onset_s": 107.2727273,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1400.55,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h32/nirs/sub-h32_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15677,
+      "n_times_out": 15677,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15677,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1372.272727,
+      "events_min_onset_s": 206.0909091,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1425.18,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h4/nirs/sub-h4_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15016,
+      "n_times_out": 15016,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15016,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1317.272727,
+      "events_min_onset_s": 144.6363636,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1365.09,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h5/nirs/sub-h5_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 13796,
+      "n_times_out": 13796,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13796,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1207.909091,
+      "events_min_onset_s": 104.1818182,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1254.18,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h6/nirs/sub-h6_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15106,
+      "n_times_out": 15106,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15106,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1322.818182,
+      "events_min_onset_s": 125.2727273,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1373.27,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h7/nirs/sub-h7_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14715,
+      "n_times_out": 14715,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14715,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1278.909091,
+      "events_min_onset_s": 125.7272727,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1337.73,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h8/nirs/sub-h8_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15013,
+      "n_times_out": 15013,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15013,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1317.727273,
+      "events_min_onset_s": 133.1818182,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1364.82,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-h9/nirs/sub-h9_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14601,
+      "n_times_out": 14601,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14601,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1290.727273,
+      "events_min_onset_s": 134.7272727,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1327.36,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l1/nirs/sub-l1_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 13656,
+      "n_times_out": 13656,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13656,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1177.181818,
+      "events_min_onset_s": 54.81818182,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1241.45,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l10/nirs/sub-l10_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14313,
+      "n_times_out": 14313,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14313,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1255.727273,
+      "events_min_onset_s": 131.1818182,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1301.18,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l11/nirs/sub-l11_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14146,
+      "n_times_out": 14146,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14146,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1252.454545,
+      "events_min_onset_s": 84.63636364,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1286.0,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l12/nirs/sub-l12_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14920,
+      "n_times_out": 14920,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14920,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1286.090909,
+      "events_min_onset_s": 109.5454545,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1356.36,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l13/nirs/sub-l13_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14814,
+      "n_times_out": 14814,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14814,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1278.454545,
+      "events_min_onset_s": 109.7272727,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1346.73,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l14/nirs/sub-l14_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14134,
+      "n_times_out": 14134,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14134,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1227.636364,
+      "events_min_onset_s": 105.2727273,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1284.91,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l15/nirs/sub-l15_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14425,
+      "n_times_out": 14425,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14425,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1265.818182,
+      "events_min_onset_s": 104.4545455,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1311.36,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l16/nirs/sub-l16_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 13422,
+      "n_times_out": 13422,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13422,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1140.727273,
+      "events_min_onset_s": 50.54545455,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1220.18,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l17/nirs/sub-l17_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15086,
+      "n_times_out": 15086,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15086,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1328.818182,
+      "events_min_onset_s": 149.1818182,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1371.45,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l18/nirs/sub-l18_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14562,
+      "n_times_out": 14562,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14562,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1268.545455,
+      "events_min_onset_s": 81.72727273,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1323.82,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l19/nirs/sub-l19_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14342,
+      "n_times_out": 14342,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14342,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1260.545455,
+      "events_min_onset_s": 99.54545455,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1303.82,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l2/nirs/sub-l2_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14623,
+      "n_times_out": 14623,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14623,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1256.363636,
+      "events_min_onset_s": 110.9090909,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1329.36,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l20/nirs/sub-l20_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14412,
+      "n_times_out": 14412,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14412,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1263.636364,
+      "events_min_onset_s": 92.90909091,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1310.18,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l21/nirs/sub-l21_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 13747,
+      "n_times_out": 13747,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13747,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1198.090909,
+      "events_min_onset_s": 39.90909091,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1249.73,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l22/nirs/sub-l22_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 13631,
+      "n_times_out": 13631,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13631,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1161.454545,
+      "events_min_onset_s": 80.81818182,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1239.18,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l23/nirs/sub-l23_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14200,
+      "n_times_out": 14200,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14200,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1239.454545,
+      "events_min_onset_s": 60.45454545,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1290.91,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l24/nirs/sub-l24_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14884,
+      "n_times_out": 14884,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14884,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1295.636364,
+      "events_min_onset_s": 115.9090909,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1353.09,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l25/nirs/sub-l25_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15972,
+      "n_times_out": 15972,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15972,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1391.272727,
+      "events_min_onset_s": 177.9090909,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1452.0,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l26/nirs/sub-l26_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15633,
+      "n_times_out": 15633,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15633,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1349.272727,
+      "events_min_onset_s": 138.2727273,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1421.18,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l27/nirs/sub-l27_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15736,
+      "n_times_out": 15736,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15736,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1370.545455,
+      "events_min_onset_s": 146.8181818,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1430.55,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l28/nirs/sub-l28_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15130,
+      "n_times_out": 15130,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15130,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1316.545455,
+      "events_min_onset_s": 130.5454545,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1375.45,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l29/nirs/sub-l29_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15261,
+      "n_times_out": 15261,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15261,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1328.545455,
+      "events_min_onset_s": 127.3636364,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1387.36,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l3/nirs/sub-l3_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14216,
+      "n_times_out": 14216,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14216,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1239.818182,
+      "events_min_onset_s": 73.54545455,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1292.36,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l30/nirs/sub-l30_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15818,
+      "n_times_out": 15818,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15818,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1330.909091,
+      "events_min_onset_s": 126.4545455,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1438.0,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l31/nirs/sub-l31_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15361,
+      "n_times_out": 15361,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15361,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1346.909091,
+      "events_min_onset_s": 151.9090909,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1396.45,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l32/nirs/sub-l32_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15029,
+      "n_times_out": 15029,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15029,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1313.818182,
+      "events_min_onset_s": 127.9090909,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1366.27,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l4/nirs/sub-l4_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14810,
+      "n_times_out": 14810,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14810,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1295.272727,
+      "events_min_onset_s": 120.8181818,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1346.36,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l5/nirs/sub-l5_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 15259,
+      "n_times_out": 15259,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15259,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1323.727273,
+      "events_min_onset_s": 133.3636364,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1387.18,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l6/nirs/sub-l6_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14549,
+      "n_times_out": 14549,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14549,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1286.909091,
+      "events_min_onset_s": 144.1818182,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1322.64,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l7/nirs/sub-l7_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 16252,
+      "n_times_out": 16252,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16252,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1429.090909,
+      "events_min_onset_s": 246.6363636,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1477.45,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l8/nirs/sub-l8_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14472,
+      "n_times_out": 14472,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14472,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1261.636364,
+      "events_min_onset_s": 106.9090909,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1315.64,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    },
+    {
+      "bids": "sub-l9/nirs/sub-l9_task-unknown_nirs.snirf",
+      "format": "nirs",
+      "src_exts": [
+        "nirs"
+      ],
+      "n_times_src": 14254,
+      "n_times_out": 14254,
+      "n_ch_src": 96,
+      "n_ch_out": 96,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.999999999999687,
+      "fs_out": 10.999999999999687,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 48,
+      "events_out": 48,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14254,
+      "mne_n_ch": 96,
+      "notes": [
+        "Homer .nirs MATLAB v5",
+        "aux channels in the source (.nirs aux) are not converted"
+      ],
+      "events_stats": {
+        "raw_rows": 48,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 48,
+      "events_tsv": 48,
+      "events_max_onset_s": 1263.909091,
+      "events_min_onset_s": 132.7272727,
+      "events_onset_unparsable": 0,
+      "fs": 11.0,
+      "duration_s": 1295.82,
+      "pos_dim": 2,
+      "n_channels": 96,
+      "types": {
+        "NIRSCWAMPLITUDE": 96
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 64
+  },
+  "subjects": 64,
+  "subjects_census": "unknown",
+  "subjects_expected": 64,
+  "hours": 24.045,
+  "n_ok": 64,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 148.5
+}
