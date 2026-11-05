@@ -1,0 +1,67 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "ming, xianchao": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/ybk48nnr9z",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000705",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000705",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS and SCR data of high- and low-trait-anxiety (HTA/LTA) groups",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "721 MB (65 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants split into high-trait-anxiety (HTA) and low-trait-anxiety (LTA) groups. It was converted from the original Mendeley Data release to BIDS-NIRS (SNIRF) format. The recordings are continuous-wave raw intensity at 730 and 850 nm, with a flat 2-D probe layout. Skin conductance (SCR) recordings exist in the original release but were not converted.",
+  "methods_description": "Continuous-wave fNIRS was recorded at wavelengths of 730 and 850 nm. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. The original release also includes BIOPAC skin conductance recordings (.acq files).",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "trait anxiety"
+    },
+    {
+      "term": "skin conductance response"
+    },
+    {
+      "term": "Anxiety",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "BIDS-NIRS"
+    }
+  ],
+  "source_hash": "79240f6d3a1525e037bbd0f73154e511e0c0b03ea5933bde065dc79a49fa6812"
+}
