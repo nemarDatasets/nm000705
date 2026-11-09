@@ -1,0 +1,89 @@
+{
+ "nm": "nm000705",
+ "written_utc": "2026-11-08T16:58:05Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000705",
+  "branch": "main",
+  "sha": "1598e4db273686d9fba17fd19036e6d11758cd22",
+  "commit_date": "2026-11-05T21:13:00+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:37:54Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.17632/ybk48nnr9z",
+  "title": "the fNIRS and SCR data of HTA and LTA groups",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.17632%2Fybk48nnr9z",
+  "indexed_text": "text/nm000705__9.txt",
+  "kind": "repository-record",
+  "first_author": "ming, xianchao",
+  "year": 2023,
+  "licence_of_this_copy": "info:eu-repo/semantics/openAccess; https://creativecommons.org/licenses/by/4.0/legalcode",
+  "plain_text": "text/nm000705.txt",
+  "meta": "text/nm000705.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "Mendeley Data record 'the fNIRS and SCR data of HTA and LTA groups'",
+    "deposit": "ReferencesAndLinks doi:10.17632/ybk48nnr9z",
+    "quote": "Title: the fNIRS and SCR data of HTA and LTA groups",
+    "location": "record",
+    "source": "https://api.datacite.org/dois/10.17632%2Fybk48nnr9z [repository record (DataCite / repository API); paper doi:10.17632/ybk48nnr9z; record, paragraph 0 of text/nm000705__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "not stated in the record",
+    "deposit": "64 sub-* folders (group h 32, l 32)"
+   },
+   {
+    "what": "task",
+    "paper": "not stated in the record",
+    "deposit": "TaskName unknown"
+   },
+   {
+    "what": "device",
+    "paper": "not stated in the record",
+    "deposit": "15 src, 16 det, 48 pairs, 730/850 nominal, 11 Hz"
+   },
+   {
+    "what": "authors",
+    "paper": "ming, xianchao (Mendeley creator)",
+    "deposit": "Authors: ming, xianchao"
+   },
+   {
+    "what": "dates",
+    "paper": "Mendeley Data 2023",
+    "deposit": "Name 'Ming 2023'"
+   }
+  ],
+  "note": "repository record only; groups high / low trait anxiety (HTA / LTA) match the deposit's group column h / l"
+ },
+ "fields": [],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "fNIRS and skin conductance in high and low trait anxiety (Ming 2023)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}
