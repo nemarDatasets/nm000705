@@ -1,0 +1,62 @@
+{
+ "base": "e33cdc283a3b0bf6f2aceb2c67310704874b8335",
+ "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "inputs": {
+  "C": {
+   "base": "e33cdc283a3b0bf6f2aceb2c67310704874b8335",
+   "json_sha256": "dd5ceb0a61de8afe52b7d20e2c524ded39b613c50428b55a4fbaa13698aa0997",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000705.json",
+   "ready_sha256": "15845c4c4b218d7ee9b85dd966d3b3991359fea8a6da9eb567ed4f5787da6646"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {
+  "D": "montage QA fail: montage QA failed this tree: written tier(s) ['T5'] in tiers_fail (entry code geomd0_v4, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )"
+ },
+ "results": {
+  "C": {
+   "codes_added": 6,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "*",
+     "finding": "round 1: 0 code(s) with a stated meaning, unmapped 6. No source names the Homer s-matrix columns condition_1..6. README: 'the source does not name the conditions'; no associated paper identified. Mendeley record ybk48nnr9z description only says 'h1 represents one participant in high-trait-anxiety group'; files are two RAR archives (fNIRS, SCR). Columns of a Homer s matrix may also be per-record...",
+     "quote": "",
+     "source": "C/levels/nm000705.json (wave C round 1, no READY; snapshot C/c2/r1_snapshot)"
+    },
+    {
+     "code": "*",
+     "finding": "event_codes status paper_not_accessible; mapped 0; papers: 10.1016/j.neuroimage.2025.121037 (not_accessible); 10.17632/ybk48nnr9z (deposit_txt)",
+     "quote": "",
+     "source": "audit317/paper_montage_1111/evidence/nm000705.json (paper round, miner C)"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-unknown_events.json"
+   ],
+   "n_levels": 6,
+   "payload_base": "e33cdc283a3b0bf6f2aceb2c67310704874b8335",
+   "per_file": [
+    {
+     "codes_added": 6,
+     "file": "task-unknown_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": [
+    "condition_1",
+    "condition_2",
+    "condition_3",
+    "condition_4",
+    "condition_5",
+    "condition_6"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
