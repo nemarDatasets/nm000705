@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and skin conductance in people with high and low trait anxiety (Ming 2023)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants, 32 with high trait anxiety and 32 with low trait anxiety. Skin conductance recordings were collected alongside them in the original release. This copy is a BIDS-NIRS conversion in SNIRF format of the public Mendeley Data deposit. It holds raw continuous-wave intensity at 730 and 850 nm, with stimulus events derived from the source files.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 15 sources, 16 detectors and 48 channels, sampled at about 11 Hz. The original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Skin conductance was recorded with BIOPAC .acq files, which were not converted.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants divided into high trait anxiety (HTA, n=32) and low trait anxiety (LTA, n=32) groups. Raw continuous-wave intensity data at 730 and 850 nm were converted from Homer .nirs files to BIDS-NIRS (SNIRF). Skin conductance (SCR) recordings accompanied the original release but were not converted.",
+  "methods_description": "fNIRS was recorded with 15 sources and 16 detectors (48 channel pairs) at wavelengths of 730 and 850 nm and about 11 Hz sampling. Raw intensity from Homer .nirs files was written to SNIRF 1.1 without filtering or resampling. Skin conductance was recorded with BIOPAC (.acq) files, not converted.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,12 +25,14 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "Galvanic Skin Response",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -69,5 +71,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "39ba52ac58f138b31abf4aa49f6487f5f117c44a4c919a50f97ee47c35691a89"
+  "source_hash": "3e610bd3001c99d15dec5552fc95131bdd0c888dfe25f00dbbb8edd587aded4c"
 }
