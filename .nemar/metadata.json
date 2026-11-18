@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and skin conductance in people with high and low trait anxiety (Ming 2023)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants divided into high trait anxiety (HTA, n=32) and low trait anxiety (LTA, n=32) groups. Raw continuous-wave intensity data at 730 and 850 nm were converted from Homer .nirs files to BIDS-NIRS (SNIRF). Skin conductance (SCR) recordings accompanied the original release but were not converted.",
-  "methods_description": "fNIRS was recorded with 15 sources and 16 detectors (48 channel pairs) at wavelengths of 730 and 850 nm and about 11 Hz sampling. Raw intensity from Homer .nirs files was written to SNIRF 1.1 without filtering or resampling. Skin conductance was recorded with BIOPAC (.acq) files, not converted.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants divided into high trait anxiety (n=32) and low trait anxiety (n=32) groups. Data are raw continuous-wave intensity at 730 and 850 nm, converted from Homer .nirs files to BIDS-NIRS (SNIRF). Skin conductance recordings were collected in the original release but are not converted in this copy.",
+  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 730 and 850 nm with 15 sources and 16 detectors (48 channel pairs) at about 11 Hz. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Skin conductance was recorded with BIOPAC and is available only from the source repository.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,10 +14,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "skin conductance"
+      "term": "trait anxiety"
     },
     {
-      "term": "trait anxiety"
+      "term": "skin conductance"
     },
     {
       "term": "Anxiety",
@@ -30,9 +30,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Galvanic Skin Response",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -71,5 +69,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "3e610bd3001c99d15dec5552fc95131bdd0c888dfe25f00dbbb8edd587aded4c"
+  "source_hash": "312b449d4d8049d45679cb35e872bbd78052ea6859cfb66ddd5d1283d899fc18"
 }
