@@ -8,7 +8,8 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17632/ybk48nnr9z",
-    "https://data.mendeley.com/datasets/ybk48nnr9z"
+    "https://data.mendeley.com/datasets/ybk48nnr9z",
+    "https://doi.org/10.1016/j.neuroimage.2025.121037"
   ],
   "GeneratedBy": [
     {
@@ -26,5 +27,8 @@
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "DatasetVersion": "1.0.1",
-  "Version": "1.0.10"
+  "Version": "1.0.10",
+  "EthicsApprovals": [
+    "Ethics Committee of Sichuan Normal University"
+  ]
 }
