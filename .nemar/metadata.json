@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and SCR data of high- and low-trait-anxiety (HTA/LTA) groups",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants split into high-trait-anxiety (HTA, n=32) and low-trait-anxiety (LTA, n=32) groups. It was converted from a public Mendeley Data release to BIDS-NIRS (SNIRF format). The recordings are continuous-wave raw intensity at 730 and 850 nm from a 15-source, 16-detector probe. The original release also includes skin conductance (SCR) recordings, which were not converted.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 15 sources, 16 detectors and 48 channel pairs at about 11 Hz. Skin conductance was recorded with BIOPAC. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants, split evenly between high-trait-anxiety (HTA) and low-trait-anxiety (LTA) groups. Raw continuous-wave intensity data were recorded at 730 and 850 nm and converted to BIDS-NIRS (SNIRF). The accompanying skin conductance (SCR) recordings are available from the source repository but were not converted.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 15 sources, 16 detectors and 48 channels at about 11 Hz. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Skin conductance was recorded with BIOPAC (.acq) and is not included in this copy.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,13 +14,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "skin conductance"
     },
     {
       "term": "trait anxiety"
-    },
-    {
-      "term": "skin conductance"
     },
     {
       "term": "Anxiety",
@@ -28,7 +25,14 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
     },
     {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Galvanic Skin Response",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
     }
   ],
   "related_identifiers": [
@@ -45,6 +49,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm000705",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2025.121037",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -68,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c9e5d292d14d3fd6eeebd6fad5ba6566c0c36e8f9d1632edcc84fff19193e96b"
+  "source_hash": "00c4f9811a128c78ec0313fb5f1da1529dc31ea4b2ffd62256aff9f851a59a9a"
 }
