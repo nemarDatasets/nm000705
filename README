@@ -1,4 +1,6 @@
-# fNIRS and skin conductance in people with high and low trait anxiety (Ming 2023)
+# the fNIRS and SCR data of HTA and LTA groups
+
+In short: fNIRS and skin conductance in people with high and low trait anxiety (Ming 2023).
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 

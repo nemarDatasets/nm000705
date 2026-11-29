@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS and SCR data of high- and low-trait-anxiety (HTA/LTA) groups",
+  "Name": "the fNIRS and SCR data of HTA and LTA groups",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -26,8 +26,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "DatasetVersion": "1.0.1",
-  "Version": "1.0.10",
+  "DatasetVersion": "1.0.11",
+  "Version": "1.0.11",
   "EthicsApprovals": [
     "Ethics Committee of Sichuan Normal University"
   ]
