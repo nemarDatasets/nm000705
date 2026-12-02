@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "the fNIRS and SCR data of HTA and LTA groups",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants split into high trait anxiety (HTA, 32) and low trait anxiety (LTA, 32) groups, converted to BIDS-NIRS in SNIRF format. Recordings are continuous-wave raw intensity at 730 and 850 nm. The original release also includes skin conductance (SCR) recordings, which are not converted here. A related paper (Ming et al., 2025, NeuroImage, 'Integrating behavioral and neurophysiological insights: High trait anxiety enhances observational fear learning') is listed as a reference; its association with this deposit has not been verified.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 15 sources and 16 detectors (48 channel pairs) at about 11 Hz. Skin conductance was recorded with BIOPAC. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants grouped by high (HTA) and low (LTA) trait anxiety, with 32 participants per group. Raw continuous-wave intensity was recorded at 730 and 850 nm at 11 Hz and converted to BIDS-NIRS (SNIRF). Skin conductance (SCR) recordings accompany the original release but are not converted in this copy.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 15 sources and 16 detectors (48 channel pairs) at wavelengths of 730 and 850 nm and a sampling rate of 11 Hz. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Skin conductance was recorded with BIOPAC and is not converted.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,6 +20,9 @@
       "term": "skin conductance"
     },
     {
+      "term": "observational fear learning"
+    },
+    {
       "term": "Anxiety",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
@@ -28,9 +31,6 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -66,7 +66,6 @@
   "formats": [
     ".json",
     ".md",
-    ".png",
     ".py",
     ".rar",
     ".sh",
@@ -75,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f333af78801765d94d8978b03e80f84573efb9b58904ffc7e830f8264d2164e6"
+  "source_hash": "677fba65264086a349e787d84a5fad05286aecaa4270e8b6779a1d84798c8166"
 }
