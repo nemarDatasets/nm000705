@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "the fNIRS and SCR data of HTA and LTA groups",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants grouped by high (HTA) and low (LTA) trait anxiety, with 32 participants per group. Raw continuous-wave intensity was recorded at 730 and 850 nm at 11 Hz and converted to BIDS-NIRS (SNIRF). Skin conductance (SCR) recordings accompany the original release but are not converted in this copy.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 15 sources and 16 detectors (48 channel pairs) at wavelengths of 730 and 850 nm and a sampling rate of 11 Hz. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Skin conductance was recorded with BIOPAC and is not converted.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants grouped by high trait anxiety (HTA, n=32) and low trait anxiety (LTA, n=32). The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release. Raw continuous-wave intensity was recorded at 730 and 850 nm at 11 Hz. Skin conductance (SCR) recordings were collected in the original release but are not converted here.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm and 11 Hz, with 15 sources and 16 detectors (48 channel pairs per recording). Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Skin conductance was recorded with BIOPAC in the source release.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,13 +14,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "trait anxiety"
-    },
-    {
       "term": "skin conductance"
     },
     {
-      "term": "observational fear learning"
+      "term": "trait anxiety"
     },
     {
       "term": "Anxiety",
@@ -31,6 +28,9 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -67,12 +67,11 @@
     ".json",
     ".md",
     ".py",
-    ".rar",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "677fba65264086a349e787d84a5fad05286aecaa4270e8b6779a1d84798c8166"
+  "source_hash": "33727b0ee6dd17bf429ed77178fa6aada09dad2e42a93c5259eff588d7027aca"
 }
