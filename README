@@ -25,7 +25,7 @@ ming, xianchao. "the fNIRS and SCR data of HTA and LTA groups". https://data.men
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: Ethics Committee of Sichuan Normal University.
 
 
@@ -92,3 +92,7 @@ ming, xianchao. "the fNIRS and SCR data of HTA and LTA groups". https://data.men
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
 - Disagrees (0): nothing.
+
+## Source files not included in this release
+
+The original upstream files that the BIDS conversion was made from (2 x .rar) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
