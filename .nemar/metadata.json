@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "the fNIRS and SCR data of HTA and LTA groups",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 64 participants divided into high trait anxiety (HTA) and low trait anxiety (LTA) groups, with 32 participants per group. The data were collected as continuous-wave raw intensity at 730 and 850 nm and sampled at 11 Hz. This copy was converted to BIDS-NIRS (SNIRF). The accompanying skin conductance (SCR) recordings are not converted and remain available from the source repository.",
-  "methods_description": "Continuous-wave fNIRS with 15 sources and 16 detectors (48 pairs, 96 channels) at 730 and 850 nm, sampled at 11 Hz. Homer .nirs files were converted to SNIRF without filtering or resampling. Skin conductance was recorded with BIOPAC and is available only in the source repository.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants divided into high trait anxiety (HTA) and low trait anxiety (LTA) groups, with 32 participants per group. Continuous-wave data were acquired at 730 and 850 nm with a sampling rate of 11 Hz. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release. The skin conductance recordings of the original release are not converted.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm and 11 Hz, using 15 sources and 16 detectors (48 source-detector pairs). Raw Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Skin conductance was recorded separately with BIOPAC and is not part of the conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,10 +14,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "skin conductance"
+      "term": "trait anxiety"
     },
     {
-      "term": "trait anxiety"
+      "term": "skin conductance"
     },
     {
       "term": "Anxiety",
@@ -25,7 +25,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
     },
     {
-      "term": "observational fear learning"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -69,5 +71,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bc0e31ef048fc02124004cf0d2295d7f34fb949a12fd5aaf06ea2a0d0340c553"
+  "source_hash": "c2e322dcaa4f890d9a3b88bfe1dcaf35b27a7d1e517918ca294ea4ff7f3633c9"
 }
