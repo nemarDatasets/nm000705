@@ -96,3 +96,11 @@ ming, xianchao. "the fNIRS and SCR data of HTA and LTA groups". https://data.men
 ## Source files not included in this release
 
 The original upstream files that the BIDS conversion was made from (2 x .rar) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+
+## Directory layout
+
+- Root files: `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-unknown_events.json`.
+- `sub-*/nirs/`: 64 subject directories (`sub-h1`..`sub-l9`) containing 64 continuous-wave SNIRF recordings (96 channels per recording at 11.0 Hz) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `sourcedata/`: Upstream Mendeley provenance manifests and documentation.
+- `code/`: BIDS-NIRS conversion, processing, and QC scripts.
+- `derivatives/neuralreport/`: 4-file NeuralReport quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).

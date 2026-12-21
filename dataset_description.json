@@ -22,12 +22,13 @@
   "SourceDatasets": [
     {
       "DOI": "10.17632/ybk48nnr9z",
-      "URL": "https://data.mendeley.com/datasets/ybk48nnr9z"
+      "URL": "https://data.mendeley.com/datasets/ybk48nnr9z",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite ming, xianchao. \"the fNIRS and SCR data of HTA and LTA groups\". https://data.mendeley.com/datasets/ybk48nnr9z, and this NEMAR deposit.",
   "DatasetVersion": "1.0.13",
-  "Version": "1.0.13",
+  "Version": "1.0.14",
   "EthicsApprovals": [
     "Ethics Committee of Sichuan Normal University"
   ]

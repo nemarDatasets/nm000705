@@ -1,7 +1,7 @@
 # Plain text of the repository record: ming, xianchao (first author) (2023). the fNIRS and SCR data of HTA and LTA groups. https://doi.org/10.17632/ybk48nnr9z
 # Source of this copy: https://api.datacite.org/dois/10.17632%2Fybk48nnr9z (version n/a), retrieved 2026-11-08T15:35:03Z; source sha256 b5a5ab269f1ff1cfe4af4f2f7d99a64907675fcad53bad38e8ff33cbde8812ca.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the metadata verification (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 ## record
 
