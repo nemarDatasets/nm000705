@@ -12,8 +12,8 @@ folder. The source states that each file is one participant ("h1 represents one 
 ## Findings
 
 ### P1
-1. **64 participants merged into one subject** (convert.py subject planner, auto:folder; conv/subject_map.tsv)
-   - Evidence: subject_map.tsv maps the release folder name (Chinese for "fNIRS raw data, renumbered") to p001.
+1. **64 participants merged into one subject** (convert.py subject planner, auto:folder; conv/participant_codes.tsv)
+   - Evidence: participant_codes.tsv maps the release folder name (Chinese for "fNIRS raw data, renumbered") to p001.
      The census participant count is `unknown`, so the planner keeps `folder`. The census paths are
      `fNIRS原始数据重编号.rar!fNIRS原始数据重编号/{h1..h32,l1..l32}.nirs`. The repository description says each code is
      one participant, and the title names the HTA and LTA groups. As released, one "participant" has 64 runs, which
@@ -46,7 +46,7 @@ folder. The source states that each file is one participant ("h1 represents one 
 
 ## Checks performed
 - Packet, gate_report, conversion_report (64 recs; data_exact, time_equal, channels_equal, events equal, fs 11 Hz),
-  subject_map.tsv, forbidden_tokens.txt (empty; tokens_checked 0, nothing identifying to check), STATE log.
+  participant_codes.tsv, forbidden_tokens.txt (empty; tokens_checked 0, nothing identifying to check), STATE log.
 - Census row and measure3 record (64 nirs paths, exts nirs 64 / acq 64), download listing (2 archives).
 - loadmat of staged h1.nirs: fields SD/ml/d/t/aux/s (no CondNames), SpatialUnit cm, Lambda 730/850, `s` 6 columns
   with 12/6/6/12/6/6 onsets (= 48 events), t starting at 1/11 s, aux all zeros.
