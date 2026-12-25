@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "the fNIRS and SCR data of HTA and LTA groups (high and low trait anxiety; fNIRS only)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 64 university students, 32 with high trait anxiety and 32 with low trait anxiety, collected during an observational fear learning paradigm. This NEMAR copy converts the raw continuous-wave intensity data (730 and 850 nm, 11 Hz) from the original Mendeley Data release to BIDS-NIRS (SNIRF). The accompanying skin conductance recordings are not included in the conversion.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 96 channels per recording at 11 Hz. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, and stimulus onsets were written to events.tsv. Optode positions are a flat 2-D layout.",
+  "title": "the fNIRS and SCR data of HTA and LTA groups",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 64 university students, 32 with high trait anxiety (HTA) and 32 with low trait anxiety (LTA). The recordings were collected during an observational fear learning paradigm, alongside skin conductance responses that are not converted in this copy. The data are a signal-identical BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, with continuous-wave raw intensity at 730 and 850 nm sampled at 11 Hz.",
+  "methods_description": "Continuous-wave fNIRS recorded at 730 and 850 nm with 96 channels per recording at 11 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Stimulus onsets were taken from the Homer s matrix. Skin conductance was recorded with BIOPAC but is not included in this copy.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,20 +17,16 @@
       "term": "trait anxiety"
     },
     {
-      "term": "observational fear learning"
-    },
-    {
       "term": "skin conductance"
     },
     {
-      "term": "Anxiety",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
+      "term": "fear learning"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "observational learning"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -52,7 +48,7 @@
     {
       "identifier": "10.1016/j.neuroimage.2025.121037",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.17632/ybk48nnr9z.1",
@@ -79,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b659a6c964eead1278c68dfce81287094bbe908b0b2d222d616262b3ece32565"
+  "source_hash": "8a2d16cb6af4cc14ca9cf29d1798870f1f01ed4b6bff488d1e0ffec2b696bc36"
 }
