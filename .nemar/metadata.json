@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "the fNIRS and SCR data of HTA and LTA groups",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants divided into high trait anxiety (HTA) and low trait anxiety (LTA) groups, with 32 participants per group. Continuous-wave data were acquired at 730 and 850 nm with a sampling rate of 11 Hz. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release. The skin conductance recordings of the original release are not converted.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm and 11 Hz, using 15 sources and 16 detectors (48 source-detector pairs). Raw Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Skin conductance was recorded separately with BIOPAC and is not part of the conversion.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 64 participants divided into high trait anxiety (HTA) and low trait anxiety (LTA) groups (32 each), converted to BIDS-NIRS (SNIRF). Continuous-wave raw intensity was recorded at 730 and 850 nm with 11 Hz sampling and 96 channels per recording. The original release also included skin conductance (SCR) recordings, which are not converted in this copy.",
+  "methods_description": "Continuous-wave fNIRS recorded at 730 and 850 nm with 15 sources and 16 detectors (48 source-detector pairs) at 11 Hz. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Skin conductance was recorded in parallel with BIOPAC and is not converted.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,6 +28,9 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "observational fear learning"
     }
   ],
   "related_identifiers": [
@@ -71,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c2e322dcaa4f890d9a3b88bfe1dcaf35b27a7d1e517918ca294ea4ff7f3633c9"
+  "source_hash": "b03fd7f1d8f12e84b4aef7c994756fdcc070f74c1f6023dd4b31af794a0dfc30"
 }
