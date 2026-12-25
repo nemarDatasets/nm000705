@@ -1,5 +1,5 @@
 {
-  "Name": "the fNIRS and SCR data of HTA and LTA groups (high and low trait anxiety; fNIRS only)",
+  "Name": "the fNIRS and SCR data of HTA and LTA groups",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -27,5 +27,5 @@
     }
   ],
   "HowToAcknowledge": "Please cite ming, xianchao. \"the fNIRS and SCR data of HTA and LTA groups\". https://data.mendeley.com/datasets/ybk48nnr9z, and this NEMAR deposit.",
-  "Version": "1.0.15"
+  "Version": "1.0.16"
 }

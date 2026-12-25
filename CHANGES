@@ -1,3 +1,6 @@
+1.0.16	2026-12-25
+	- Name again matches the title of the upstream record; README gives the recording type and the paradigm.
+
 1.0.15	2026-12-25
 	- Removed sourcedata/ (original source files) and the references to it; no recording, channel or event file changed.
 	- Removed EthicsApprovals, which named a committee without a quoted approval statement; README Ethics explains this.

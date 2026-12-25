@@ -1,4 +1,4 @@
-# the fNIRS and SCR data of HTA and LTA groups (high and low trait anxiety; fNIRS only)
+# the fNIRS and SCR data of HTA and LTA groups
 
 The original upstream archives are not part of this copy; they are available from the Mendeley Data record cited in Source.
 

@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-21T01:16:58+00:00",
   "dataset_id": "nm000705",
-  "dataset_title": "the fNIRS and SCR data of HTA and LTA groups (high and low trait anxiety; fNIRS only)",
+  "dataset_title": "the fNIRS and SCR data of HTA and LTA groups",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",
