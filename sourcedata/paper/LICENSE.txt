@@ -1,6 +1,0 @@
-Repository record: the fNIRS and SCR data of HTA and LTA groups
-DOI: https://doi.org/10.17632/ybk48nnr9z
-Journal / year: n/a 2023
-File: 10.17632_ybk48nnr9z.txt: plain text of the copy at https://api.datacite.org/dois/10.17632%2Fybk48nnr9z (n/a); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: upstream_metadata.json (licence_of_this_copy); text record text/nm000705.txt; retrieved 2026-11-08T15:35:03Z.
-Please cite the repository record; the licence terms above apply to these files.
