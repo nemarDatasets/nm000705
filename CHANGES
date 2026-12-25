@@ -1,5 +1,10 @@
+1.0.15	2026-12-25
+	- Removed sourcedata/ (original source files) and the references to it; no recording, channel or event file changed.
+	- Removed EthicsApprovals, which named a committee without a quoted approval statement; README Ethics explains this.
+	- Added a short description to Name, cited version 1 of the Mendeley Data record, and named the related article in README.
+	- Replaced contact details and references to other records in code/ with placeholders; added .gitattributes.
+
 1.0.14	2026-12-20
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Wrote byte-exact official NEMAR CC-BY-4.0 LICENSE and pinned SourceDatasets[0].Version to 1 (10.17632/ybk48nnr9z).
 	- Scrubbed cluster paths and internal tags in code/ in place (zero deletions) and generated 4-file derivatives/neuralreport/ QC summary (64 subjects, 64 SNIRFs, 24.04 hours).
 	- Renamed README to README.md, documented 96 channels per recording at 11.0 Hz and Directory layout, and normalized CHANGES.

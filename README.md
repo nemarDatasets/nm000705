@@ -1,35 +1,37 @@
-# the fNIRS and SCR data of HTA and LTA groups
+# the fNIRS and SCR data of HTA and LTA groups (high and low trait anxiety; fNIRS only)
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original upstream archives are not part of this copy; they are available from the Mendeley Data record cited in Source.
 
-In short: fNIRS and skin conductance in people with high and low trait anxiety (Ming 2023).
+In short: fNIRS recordings of 64 people with high (32) or low (32) trait anxiety (Ming 2023). The skin conductance (SCR) recordings named in the upstream title are not converted here.
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
-h1 represents one participant in high-trait-anxiety
+h1 represents one participant in high-trait-anxiety group
 
 
 ## Citation and contact
 
-ming, xianchao. "the fNIRS and SCR data of HTA and LTA groups". https://data.mendeley.com/datasets/ybk48nnr9z. This deposit is a signal-identical BIDS conversion of that release.
+ming, xianchao. "the fNIRS and SCR data of HTA and LTA groups". https://doi.org/10.17632/ybk48nnr9z.1. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
 - Repository: mendeley (mendeley:ybk48nnr9z)
-- Dataset DOI: https://doi.org/10.17632/ybk48nnr9z
-- URL: https://data.mendeley.com/datasets/ybk48nnr9z
+- Dataset DOI: https://doi.org/10.17632/ybk48nnr9z.1 (version 1)
+- URL: https://data.mendeley.com/datasets/ybk48nnr9z/1
 - Creators (repository metadata): ming, xianchao
 - Publication year: 2023
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 
 
-## Licence and ethics status (2026-12-01)
+## Licence
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethics Committee of Sichuan Normal University.
+- CC-BY-4.0, as stated by the Mendeley Data record; the same licence is in `License` and LICENSE.
 
+## Ethics
+
+- The Mendeley Data record gives no ethics statement. The text of the related article (see Related article) could not be read for this copy, so no approval is quoted and `EthicsApprovals` is absent. Readers should consult the article for the ethics statement.
 
 ## At a glance
 
@@ -74,26 +76,19 @@ ming, xianchao. "the fNIRS and SCR data of HTA and LTA groups". https://data.men
 - 3072 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
 - trial_type condition_1 to condition_6 is the column index of the Homer s matrix; the source does not name the conditions.
 
-## Known gaps
+## Task label
 
-- no associated paper identified.
+- The recordings are labelled `task-unknown` because the source record does not name the task or say which parts of the experiment the files contain.
 
-## Source data, code and quality checks (version 1.0.2)
+## Related article
 
-- sourcedata/mendeley_ybk48nnr9z/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- Ming et al. (2025), NeuroImage 307:121037, https://doi.org/10.1016/j.neuroimage.2025.121037. Its abstract describes 64 university students, half with high and half with low trait anxiety, recorded with fNIRS and skin conductance during observational fear learning. The first author, the groups and the measures agree with this dataset, but the Mendeley record does not name the article, so the link is an inference.
+
+## Code and quality checks
+
+- code/: the conversion code and inputs used for this copy, run.sh to repeat it on files downloaded from the Mendeley Data record, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (raw (note): 17% of channels have non-positive samples, 4% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 2 outlier recordings.
-
-## Paper and verification
-
-- Repository record: ming, xianchao (first author) (2023). the fNIRS and SCR data of HTA and LTA groups. https://doi.org/10.17632/ybk48nnr9z
-- Association with this dataset: no-paper (data statement: Mendeley Data record 'the fNIRS and SCR data of HTA and LTA groups' / deposit ReferencesAndLinks doi:10.17632/ybk48nnr9z; N: not stated in the record / deposit 64 sub-* folders (group h 32, l 32); task: not stated in the record / deposit TaskName unknown; device: not stated in the record / deposit 15 src, 16 det, 48 pairs, 730/850 nominal, 11 Hz; authors: ming, xianchao (Mendeley creator) / deposit Authors: ming, xianchao).
-- Checked against this deposit at commit 1598e4db2736 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.17632_ybk48nnr9z.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
-- Agrees (0): none of the checked facts.
-- Filled in from the repository record (0): no BIDS metadata field.
-- Disagrees (0): nothing.
 
 ## Source files not included in this release
 
@@ -103,6 +98,5 @@ The original upstream files that the BIDS conversion was made from (2 x .rar) ar
 
 - Root files: `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-unknown_events.json`.
 - `sub-*/nirs/`: 64 subject directories (`sub-h1`..`sub-l9`) containing 64 continuous-wave SNIRF recordings (96 channels per recording at 11.0 Hz) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
-- `sourcedata/`: Upstream Mendeley provenance manifests and documentation.
 - `code/`: BIDS-NIRS conversion, processing, and QC scripts.
 - `derivatives/neuralreport/`: 4-file NeuralReport quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
