@@ -16,7 +16,7 @@ Each participant has one recording in a sub-*/nirs/ directory. The group column 
 
 ## Study and ethics
 
-[Ming et al. (2025), NeuroImage](https://doi.org/10.1016/j.neuroimage.2025.121037) describe the acquisition and task in sections 2.1–2.3. Their data statement points to [the study project](https://osf.io/ypa2c). The Mendeley record does not cite the paper. The creator, group sizes, instrument configuration and sampling rate agree with the study. The 64 .nirs file sizes in the study archive match the source inventory as a set, and a comparison of one recording confirmed identical intensity samples.
+[Ming et al. (2025), NeuroImage](https://doi.org/10.1016/j.neuroimage.2025.121037) describe the acquisition and task in sections 2.1–2.3. Their data statement identifies an Open Science Framework project (ypa2c). It was used only to check the study association. All recordings in this conversion come from Mendeley Data v1. The Mendeley record does not cite the paper. The creator, group sizes, instrument configuration and sampling rate agree with the study. The 64 .nirs file sizes in the study archive match the source inventory as a set, and a comparison of one recording confirmed identical intensity samples.
 
 Section 2.1 states
 

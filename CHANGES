@@ -1,3 +1,6 @@
+1.0.19	2026-12-26
+	- Distinguished the Mendeley Data v1 recording source from the comparison archive identified in the article.
+
 1.0.18	2026-12-26
 	- Pinned the citation to Mendeley Data v1 (10.17632/ybk48nnr9z.1) and clarified the fNIRS scope, omitted SCR files and source archives.
 	- Documented the evidence connecting the paper to the release and reconciled participant, event and intensity counts.

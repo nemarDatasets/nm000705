@@ -27,7 +27,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite ming, xianchao (2023). the fNIRS and SCR data of HTA and LTA groups. Mendeley Data, V1. https://doi.org/10.17632/ybk48nnr9z.1 and acknowledge this BIDS conversion.",
-  "Version": "1.0.18",
+  "Version": "1.0.19",
   "EthicsApprovals": [
     "The study was conducted in accordance with the principles outlined in the Declaration of Helsinki, with approval granted by the Ethics Committee of Sichuan Normal University. Informed consent was obtained from all participants prior to the experiment and they received monetary compensation upon completion."
   ]
