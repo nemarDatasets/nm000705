@@ -7,8 +7,8 @@
     "ming, xianchao"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.17632/ybk48nnr9z",
-    "https://data.mendeley.com/datasets/ybk48nnr9z",
+    "https://doi.org/10.17632/ybk48nnr9z.1",
+    "https://data.mendeley.com/datasets/ybk48nnr9z/1",
     "https://doi.org/10.1016/j.neuroimage.2025.121037"
   ],
   "GeneratedBy": [
@@ -26,8 +26,8 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite ming, xianchao. \"the fNIRS and SCR data of HTA and LTA groups\". https://data.mendeley.com/datasets/ybk48nnr9z, and this NEMAR deposit.",
-  "Version": "1.0.17",
+  "HowToAcknowledge": "Please cite ming, xianchao (2023). the fNIRS and SCR data of HTA and LTA groups. Mendeley Data, V1. https://doi.org/10.17632/ybk48nnr9z.1 and acknowledge this BIDS conversion.",
+  "Version": "1.0.18",
   "EthicsApprovals": [
     "The study was conducted in accordance with the principles outlined in the Declaration of Helsinki, with approval granted by the Ethics Committee of Sichuan Normal University. Informed consent was obtained from all participants prior to the experiment and they received monetary compensation upon completion."
   ]

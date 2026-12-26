@@ -1,4 +1,4 @@
-"""Run fnirs_bids.convert with the bundled census inputs and sourcedata/ as the release root (enrichment_pipeline)."""
+"""Run fnirs_bids.convert with the bundled census inputs and the downloaded archives as the release root (enrichment_pipeline)."""
 import argparse, json, os, sys
 ap = argparse.ArgumentParser()
 for k in ('--id', '--source', '--inputs', '--out', '--work', '--config', '--commit'):
@@ -19,7 +19,17 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+# Discover the public archive members at run time without a subject lookup table.
+from pathlib import Path
+from fnirs_bids.stage import list_members
+records = []
+for archive in sorted(Path(src).glob('*.rar')):
+    for name in list_members(str(archive)):
+        if name.lower().endswith('.nirs'):
+            records.append({'format': 'nirs', 'path': archive.name + '!' + name})
+if len(records) != 64:
+    raise SystemExit('Expected 64 Homer recordings in the Mendeley v1 archives')
+meas = {'recordings': records, 'exts': {'nirs': len(records), 'acq': 64}}
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

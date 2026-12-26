@@ -1,20 +1,20 @@
 {
- "task": "observationalfearlearning",
- "formats": [
-  "nirs"
- ],
- "subject_regex": "/([hl]\\d+)\\.nirs$",
- "subjects_expected": 64,
- "subjects_evidence": "repository description: 'h1 represents one participant in high-trait-anxiety'; 64 files h1-h32 and l1-l32, one per participant",
- "group_regex": "/([hl])\\d+\\.nirs$",
- "participants_note": [
-  "group: h = high trait anxiety (HTA), l = low trait anxiety (LTA), from the file-name prefix; the repository description states that h<n> is one high-trait-anxiety participant and the title names the HTA and LTA groups."
- ],
- "not_converted_note": "The skin-conductance (SCR) recordings of the release (64 BIOPAC .acq files in the SCR archive) are not converted; they remain available from the source repository.",
- "events_note": "trial_type condition_1 to condition_6 is the column index of the Homer s matrix; the source does not name the conditions.",
- "name": "fNIRS and SCR data of high- and low-trait-anxiety (HTA/LTA) groups",
- "known_issues": [
-  "Raw light intensity as released contains zero or negative samples in 10 of 64 runs (59 of 6144 channel recordings; 0.12% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples"
- ],
- "known_issues_evidence": "lane 9 U (5 Nov 2026): QC (R6/qc/units/mendeley_ybk48nnr9z.json) raw NOTE, '>1% non-positive samples'; full scan of the converted SNIRF files (l9/U/scan_raw.py; SNIRF copied/converted without rescaling): 109526 negative and 4664 zero samples of 91408608, 59 channel recordings with any non-positive sample, 4 with more than half; no source document states a dark-offset subtraction or another scale, so no relabel"
+  "task": "observationalfearlearning",
+  "formats": [
+    "nirs"
+  ],
+  "subject_regex": "/([hl]\\d+)\\.nirs$",
+  "subjects_expected": 64,
+  "subjects_evidence": "repository description: 'h1 represents one participant in high-trait-anxiety'; 64 files h1-h32 and l1-l32, one per participant",
+  "group_regex": "/([hl])\\d+\\.nirs$",
+  "participants_note": [
+    "group: h = high trait anxiety (HTA), l = low trait anxiety (LTA), from the file-name prefix; the repository description states that h<n> is one high-trait-anxiety participant and the title names the HTA and LTA groups."
+  ],
+  "not_converted_note": "The skin-conductance (SCR) recordings of the release (64 BIOPAC .acq files in the SCR archive) are not converted; they remain available from the source repository.",
+  "events_note": "trial_type condition_1 to condition_6 is the column index of the Homer s matrix; the source does not name the conditions.",
+  "name": "the fNIRS and SCR data of HTA and LTA groups",
+  "known_issues": [
+    "Raw light intensity as released contains zero or negative samples in 10 of 64 runs (59 of 6144 channel recordings; 0.12% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples"
+  ],
+  "known_issues_evidence": "lane 9 U (5 Nov 2026): QC (R6/qc/units/mendeley_ybk48nnr9z.json) raw NOTE, '>1% non-positive samples'; full scan of the converted SNIRF files (l9/U/scan_raw.py; SNIRF copied/converted without rescaling): 109526 negative and 4664 zero samples of 91408608, 59 channel recordings with any non-positive sample, 4 with more than half; no source document states a dark-offset subtraction or another scale, so no relabel"
 }
