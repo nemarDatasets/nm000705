@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "the fNIRS and SCR data of HTA and LTA groups",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 64 university students selected for high (n=32) or low (n=32) trait anxiety, collected during an observational fear learning paradigm. Data were acquired with a continuous-wave system (15 emitters, 16 detectors, 730 and 850 nm, 11 Hz) and converted to BIDS-NIRS in SNIRF format. Skin conductance recordings from the original release are not included in this copy.",
-  "methods_description": "Raw continuous-wave fNIRS intensity was recorded with a NirsScan device (HuiChuang, China) at 11 Hz while participants completed an observational fear acquisition phase (video of a demonstrator, 12 CS+ and 12 CS- trials), a rest period, and a direct test phase. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "Raw fNIRS recordings from 64 university students (32 with high trait anxiety, 32 with low trait anxiety) who took part in an observational fear learning experiment. Data were recorded with a HuiChuang NirsScan system at 11 Hz, using 48 source–detector pairs at 730 and 850 nm. They were converted from the Mendeley Data release to BIDS-NIRS (SNIRF), with event markers for the observational acquisition and direct test phases. The skin conductance recordings remain in the source release.",
+  "methods_description": "fNIRS was recorded with a HuiChuang NirsScan system at 11 Hz, using 15 sources and 16 detectors forming 48 pairs. Each pair gave intensity channels at 730 nm and 850 nm, 96 channels in total. Participants watched a demonstrator during fear acquisition, rested for two minutes, then completed a direct test. Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
     },
     {
-      "term": "SNIRF"
+      "term": "Fear",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005239"
     }
   ],
   "related_identifiers": [
@@ -77,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "72b4176aceacbfd6109eec5efe0c52674765a54af452425b06df211e05d63155"
+  "source_hash": "8ec272fabbff7e1b00f0739a65694446aa61d7721a9c2d4ad83031fe551a1be7"
 }
