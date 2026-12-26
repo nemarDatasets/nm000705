@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "the fNIRS and SCR data of HTA and LTA groups",
-  "description": "Raw fNIRS recordings from 64 university students (32 with high trait anxiety, 32 with low trait anxiety) who took part in an observational fear learning experiment. Data were recorded with a HuiChuang NirsScan system at 11 Hz, using 48 source–detector pairs at 730 and 850 nm. They were converted from the Mendeley Data release to BIDS-NIRS (SNIRF), with event markers for the observational acquisition and direct test phases. The skin conductance recordings remain in the source release.",
-  "methods_description": "fNIRS was recorded with a HuiChuang NirsScan system at 11 Hz, using 15 sources and 16 detectors forming 48 pairs. Each pair gave intensity channels at 730 nm and 850 nm, 96 channels in total. Participants watched a demonstrator during fear acquisition, rested for two minutes, then completed a direct test. Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 64 university students who took part in an observational fear learning experiment, converted to BIDS-NIRS from a Mendeley Data release. Participants were split into 32 high trait anxiety (HTA) and 32 low trait anxiety (LTA) groups based on questionnaire scores. The data cover fear acquisition by observing a demonstrator and a subsequent direct test; the skin conductance (SCR) recordings are not included.",
+  "methods_description": "fNIRS was recorded with a HuiChuang NirsScan system at 11 Hz using 15 sources and 16 detectors forming 48 source-detector pairs, with intensity channels at 730 nm and 850 nm (96 channels per recording). Original Homer .nirs files were converted to SNIRF without filtering or resampling. The task comprised observational fear acquisition, a 2-minute rest, and a direct test, with 48 trial onsets per participant.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,18 +14,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "trait anxiety"
+      "term": "observational fear learning"
     },
     {
-      "term": "observational fear learning"
+      "term": "trait anxiety"
     },
     {
       "term": "skin conductance"
     },
     {
-      "term": "Anxiety",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
+      "term": "BIDS-NIRS"
     },
     {
       "term": "Fear",
@@ -79,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8ec272fabbff7e1b00f0739a65694446aa61d7721a9c2d4ad83031fe551a1be7"
+  "source_hash": "cd6f118ab6e2f2e29a3983a8dc576f070121db0cd2aef8ce80bf1af0b1673aec"
 }
