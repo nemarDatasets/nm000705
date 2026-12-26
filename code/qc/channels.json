@@ -41,14 +41,14 @@
  "layout_main_share": 1.0,
  "outlier_recordings": [
   {
-   "file": "sub-h1/nirs/sub-h1_task-unknown_nirs.snirf",
+   "file": "sub-h1/nirs/sub-h1_task-observationalfearlearning_nirs.snirf",
    "subject": "h1",
    "why": [
     "low SCI (z=-4.41)"
    ]
   },
   {
-   "file": "sub-l9/nirs/sub-l9_task-unknown_nirs.snirf",
+   "file": "sub-l9/nirs/sub-l9_task-observationalfearlearning_nirs.snirf",
    "subject": "l9",
    "why": [
     "low SCI (z=-5.62)",

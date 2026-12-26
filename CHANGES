@@ -1,3 +1,9 @@
+1.0.17	2026-12-26
+	- Renamed the task label from unknown to observationalfearlearning, the experiment described in the related article; recordings are unchanged.
+	- Added EthicsApprovals and the README Ethics quote from the article (Ethics Committee of Sichuan Normal University).
+	- Added device manufacturer and model to the NIRS sidecars, and phase descriptions to the event levels.
+	- Corrected the README population, subject label and related article statements; described the group levels in participants.json.
+
 1.0.16	2026-12-25
 	- Name again matches the title of the upstream record; README gives the recording type and the paradigm.
 

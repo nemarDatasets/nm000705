@@ -1,8 +1,12 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label; the participant code used in the Mendeley Data release"
   },
   "group": {
-    "Description": "Group as given in the source"
+    "Description": "Trait-anxiety group, from the file-name prefix of the source recording",
+    "Levels": {
+      "h": "high trait anxiety (HTA)",
+      "l": "low trait anxiety (LTA)"
+    }
   }
 }

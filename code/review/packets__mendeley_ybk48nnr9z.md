@@ -58,11 +58,11 @@
 - selected format nirs; formats seen {'nirs': 64, 'duplicates_by_fingerprint': 0, 'added_from_listing': 0, 'listing_copies': 0}; selected 64; ok 64; fail 0; subjects 64 (census measured unknown); hours 24.045; subject rules {'bids': 64}
 - errors: 0
 - first and last recordings (of 64):
-  - {"bids": "sub-h1/nirs/sub-h1_task-unknown_nirs.snirf", "n_times_src": 14614, "n_times_out": 14614, "n_ch_src": 96, "data_exact": true, "time_equal": true, "events_src": 48, "events_tsv": 48, "events_from": "reader_stim", "fs": 11.0, "duration_s": 1328.55, "pos_dim": 2, "mne_ok": true, "notes": ["Homer .nirs MATLAB v5", "aux channels in the source (.nirs aux) are not converted"], "types": {"NIRSCWAMPLITUDE": 96}}
-  - {"bids": "sub-h10/nirs/sub-h10_task-unknown_nirs.snirf", "n_times_src": 16292, "n_times_out": 16292, "n_ch_src": 96, "data_exact": true, "time_equal": true, "events_src": 48, "events_tsv": 48, "events_from": "reader_stim", "fs": 11.0, "duration_s": 1481.09, "pos_dim": 2, "mne_ok": true, "notes": ["Homer .nirs MATLAB v5", "aux channels in the source (.nirs aux) are not converted"], "types": {"NIRSCWAMPLITUDE": 96}}
-  - {"bids": "sub-h11/nirs/sub-h11_task-unknown_nirs.snirf", "n_times_src": 15568, "n_times_out": 15568, "n_ch_src": 96, "data_exact": true, "time_equal": true, "events_src": 48, "events_tsv": 48, "events_from": "reader_stim", "fs": 11.0, "duration_s": 1415.27, "pos_dim": 2, "mne_ok": true, "notes": ["Homer .nirs MATLAB v5", "aux channels in the source (.nirs aux) are not converted"], "types": {"NIRSCWAMPLITUDE": 96}}
-  - {"bids": "sub-l8/nirs/sub-l8_task-unknown_nirs.snirf", "n_times_src": 14472, "n_times_out": 14472, "n_ch_src": 96, "data_exact": true, "time_equal": true, "events_src": 48, "events_tsv": 48, "events_from": "reader_stim", "fs": 11.0, "duration_s": 1315.64, "pos_dim": 2, "mne_ok": true, "notes": ["Homer .nirs MATLAB v5", "aux channels in the source (.nirs aux) are not converted"], "types": {"NIRSCWAMPLITUDE": 96}}
-  - {"bids": "sub-l9/nirs/sub-l9_task-unknown_nirs.snirf", "n_times_src": 14254, "n_times_out": 14254, "n_ch_src": 96, "data_exact": true, "time_equal": true, "events_src": 48, "events_tsv": 48, "events_from": "reader_stim", "fs": 11.0, "duration_s": 1295.82, "pos_dim": 2, "mne_ok": true, "notes": ["Homer .nirs MATLAB v5", "aux channels in the source (.nirs aux) are not converted"], "types": {"NIRSCWAMPLITUDE": 96}}
+  - {"bids": "sub-h1/nirs/sub-h1_task-observationalfearlearning_nirs.snirf", "n_times_src": 14614, "n_times_out": 14614, "n_ch_src": 96, "data_exact": true, "time_equal": true, "events_src": 48, "events_tsv": 48, "events_from": "reader_stim", "fs": 11.0, "duration_s": 1328.55, "pos_dim": 2, "mne_ok": true, "notes": ["Homer .nirs MATLAB v5", "aux channels in the source (.nirs aux) are not converted"], "types": {"NIRSCWAMPLITUDE": 96}}
+  - {"bids": "sub-h10/nirs/sub-h10_task-observationalfearlearning_nirs.snirf", "n_times_src": 16292, "n_times_out": 16292, "n_ch_src": 96, "data_exact": true, "time_equal": true, "events_src": 48, "events_tsv": 48, "events_from": "reader_stim", "fs": 11.0, "duration_s": 1481.09, "pos_dim": 2, "mne_ok": true, "notes": ["Homer .nirs MATLAB v5", "aux channels in the source (.nirs aux) are not converted"], "types": {"NIRSCWAMPLITUDE": 96}}
+  - {"bids": "sub-h11/nirs/sub-h11_task-observationalfearlearning_nirs.snirf", "n_times_src": 15568, "n_times_out": 15568, "n_ch_src": 96, "data_exact": true, "time_equal": true, "events_src": 48, "events_tsv": 48, "events_from": "reader_stim", "fs": 11.0, "duration_s": 1415.27, "pos_dim": 2, "mne_ok": true, "notes": ["Homer .nirs MATLAB v5", "aux channels in the source (.nirs aux) are not converted"], "types": {"NIRSCWAMPLITUDE": 96}}
+  - {"bids": "sub-l8/nirs/sub-l8_task-observationalfearlearning_nirs.snirf", "n_times_src": 14472, "n_times_out": 14472, "n_ch_src": 96, "data_exact": true, "time_equal": true, "events_src": 48, "events_tsv": 48, "events_from": "reader_stim", "fs": 11.0, "duration_s": 1315.64, "pos_dim": 2, "mne_ok": true, "notes": ["Homer .nirs MATLAB v5", "aux channels in the source (.nirs aux) are not converted"], "types": {"NIRSCWAMPLITUDE": 96}}
+  - {"bids": "sub-l9/nirs/sub-l9_task-observationalfearlearning_nirs.snirf", "n_times_src": 14254, "n_times_out": 14254, "n_ch_src": 96, "data_exact": true, "time_equal": true, "events_src": 48, "events_tsv": 48, "events_from": "reader_stim", "fs": 11.0, "duration_s": 1295.82, "pos_dim": 2, "mne_ok": true, "notes": ["Homer .nirs MATLAB v5", "aux channels in the source (.nirs aux) are not converted"], "types": {"NIRSCWAMPLITUDE": 96}}
 - aggregates over recordings: {'data_exact': 64, 'time_equal': 64, 'mne_ok': 64, 'optodes_differ_from_first_run': 0, 'pos_dim_2': 64, 'events_from_reader_stim': 64}
 
 ## Tree (top level + first subject; tree total 390 files)
@@ -266,7 +266,7 @@ h1 represents one participant in high-trait-anxiety
 
 
 ```
-## sample sub-h1/nirs/sub-h1_task-unknown_nirs.json
+## sample sub-h1/nirs/sub-h1_task-observationalfearlearning_nirs.json
 ```
 {
   "TaskName": "unknown",
@@ -279,7 +279,7 @@ h1 represents one participant in high-trait-anxiety
 }
 
 ```
-## sample sub-h1/nirs/sub-h1_task-unknown_channels.tsv
+## sample sub-h1/nirs/sub-h1_task-observationalfearlearning_channels.tsv
 ```
 name	type	source	detector	wavelength_nominal	units	status
 S1_D1 730	NIRSCWAMPLITUDE	S1	D1	730.0	n/a	good
@@ -314,7 +314,7 @@ S10_D4 730	NIRSCWAMPLITUDE	S10	D4	730.0	n/a	good
 S10_D9 730	NIRSCWAMPLITUDE	S10	D9	730.0	n/a	good
 S10_D10 730	NIRSCW
 ```
-## sample sub-h1/nirs/sub-h1_task-unknown_events.tsv
+## sample sub-h1/nirs/sub-h1_task-observationalfearlearning_events.tsv
 ```
 onset	duration	trial_type	value
 65.36363636	n/a	condition_1	1.0

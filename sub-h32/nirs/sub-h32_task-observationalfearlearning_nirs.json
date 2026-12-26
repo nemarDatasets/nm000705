@@ -1,0 +1,12 @@
+{
+  "TaskName": "observational fear learning",
+  "TaskDescription": "Observational fear acquisition phase (video of a demonstrator, 24 trials) followed by a direct test phase (24 trials), as described in https://doi.org/10.1016/j.neuroimage.2025.121037.",
+  "Manufacturer": "HuiChuang",
+  "ManufacturersModelName": "NirsScan",
+  "SamplingFrequency": 11.0,
+  "NIRSChannelCount": 96,
+  "NIRSSourceOptodeCount": 15,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 1425.18,
+  "RecordingType": "continuous"
+}

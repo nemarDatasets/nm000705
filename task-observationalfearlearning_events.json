@@ -1,0 +1,24 @@
+{
+  "onset": {
+    "Description": "Onset of the event relative to the first sample of the SNIRF time vector (SNIRF stim onsets minus time[0])",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "condition_1": "Stimulus marker 1, one of the two CS types (CS+ or CS-); by position in the run: acquisition phase (trials 1-24). The source does not say which CS type it is.",
+      "condition_2": "Stimulus marker 2, one of the two CS types (CS+ or CS-); by position in the run: test phase, first half (trials 25-36). The source does not say which CS type it is.",
+      "condition_3": "Stimulus marker 3, one of the two CS types (CS+ or CS-); by position in the run: test phase, second half (trials 37-48). The source does not say which CS type it is.",
+      "condition_4": "Stimulus marker 4, one of the two CS types (CS+ or CS-); by position in the run: acquisition phase (trials 1-24). The source does not say which CS type it is.",
+      "condition_5": "Stimulus marker 5, one of the two CS types (CS+ or CS-); by position in the run: test phase, first half (trials 25-36). The source does not say which CS type it is.",
+      "condition_6": "Stimulus marker 6, one of the two CS types (CS+ or CS-); by position in the run: test phase, second half (trials 37-48). The source does not say which CS type it is."
+    }
+  },
+  "value": {
+    "Description": "Stimulus amplitude / marker value as stored in the source file"
+  }
+}

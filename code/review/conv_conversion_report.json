@@ -11,7 +11,7 @@
   "n_selected": 64,
   "recordings": [
     {
-      "bids": "sub-h1/nirs/sub-h1_task-unknown_nirs.snirf",
+      "bids": "sub-h1/nirs/sub-h1_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -60,7 +60,7 @@
       }
     },
     {
-      "bids": "sub-h10/nirs/sub-h10_task-unknown_nirs.snirf",
+      "bids": "sub-h10/nirs/sub-h10_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -109,7 +109,7 @@
       }
     },
     {
-      "bids": "sub-h11/nirs/sub-h11_task-unknown_nirs.snirf",
+      "bids": "sub-h11/nirs/sub-h11_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -158,7 +158,7 @@
       }
     },
     {
-      "bids": "sub-h12/nirs/sub-h12_task-unknown_nirs.snirf",
+      "bids": "sub-h12/nirs/sub-h12_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -207,7 +207,7 @@
       }
     },
     {
-      "bids": "sub-h13/nirs/sub-h13_task-unknown_nirs.snirf",
+      "bids": "sub-h13/nirs/sub-h13_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -256,7 +256,7 @@
       }
     },
     {
-      "bids": "sub-h14/nirs/sub-h14_task-unknown_nirs.snirf",
+      "bids": "sub-h14/nirs/sub-h14_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -305,7 +305,7 @@
       }
     },
     {
-      "bids": "sub-h15/nirs/sub-h15_task-unknown_nirs.snirf",
+      "bids": "sub-h15/nirs/sub-h15_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -354,7 +354,7 @@
       }
     },
     {
-      "bids": "sub-h16/nirs/sub-h16_task-unknown_nirs.snirf",
+      "bids": "sub-h16/nirs/sub-h16_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -403,7 +403,7 @@
       }
     },
     {
-      "bids": "sub-h17/nirs/sub-h17_task-unknown_nirs.snirf",
+      "bids": "sub-h17/nirs/sub-h17_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -452,7 +452,7 @@
       }
     },
     {
-      "bids": "sub-h18/nirs/sub-h18_task-unknown_nirs.snirf",
+      "bids": "sub-h18/nirs/sub-h18_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -501,7 +501,7 @@
       }
     },
     {
-      "bids": "sub-h19/nirs/sub-h19_task-unknown_nirs.snirf",
+      "bids": "sub-h19/nirs/sub-h19_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -550,7 +550,7 @@
       }
     },
     {
-      "bids": "sub-h2/nirs/sub-h2_task-unknown_nirs.snirf",
+      "bids": "sub-h2/nirs/sub-h2_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -599,7 +599,7 @@
       }
     },
     {
-      "bids": "sub-h20/nirs/sub-h20_task-unknown_nirs.snirf",
+      "bids": "sub-h20/nirs/sub-h20_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -648,7 +648,7 @@
       }
     },
     {
-      "bids": "sub-h21/nirs/sub-h21_task-unknown_nirs.snirf",
+      "bids": "sub-h21/nirs/sub-h21_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -697,7 +697,7 @@
       }
     },
     {
-      "bids": "sub-h22/nirs/sub-h22_task-unknown_nirs.snirf",
+      "bids": "sub-h22/nirs/sub-h22_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -746,7 +746,7 @@
       }
     },
     {
-      "bids": "sub-h23/nirs/sub-h23_task-unknown_nirs.snirf",
+      "bids": "sub-h23/nirs/sub-h23_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -795,7 +795,7 @@
       }
     },
     {
-      "bids": "sub-h24/nirs/sub-h24_task-unknown_nirs.snirf",
+      "bids": "sub-h24/nirs/sub-h24_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -844,7 +844,7 @@
       }
     },
     {
-      "bids": "sub-h25/nirs/sub-h25_task-unknown_nirs.snirf",
+      "bids": "sub-h25/nirs/sub-h25_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -893,7 +893,7 @@
       }
     },
     {
-      "bids": "sub-h26/nirs/sub-h26_task-unknown_nirs.snirf",
+      "bids": "sub-h26/nirs/sub-h26_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -942,7 +942,7 @@
       }
     },
     {
-      "bids": "sub-h27/nirs/sub-h27_task-unknown_nirs.snirf",
+      "bids": "sub-h27/nirs/sub-h27_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -991,7 +991,7 @@
       }
     },
     {
-      "bids": "sub-h28/nirs/sub-h28_task-unknown_nirs.snirf",
+      "bids": "sub-h28/nirs/sub-h28_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1040,7 +1040,7 @@
       }
     },
     {
-      "bids": "sub-h29/nirs/sub-h29_task-unknown_nirs.snirf",
+      "bids": "sub-h29/nirs/sub-h29_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1089,7 +1089,7 @@
       }
     },
     {
-      "bids": "sub-h3/nirs/sub-h3_task-unknown_nirs.snirf",
+      "bids": "sub-h3/nirs/sub-h3_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1138,7 +1138,7 @@
       }
     },
     {
-      "bids": "sub-h30/nirs/sub-h30_task-unknown_nirs.snirf",
+      "bids": "sub-h30/nirs/sub-h30_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1187,7 +1187,7 @@
       }
     },
     {
-      "bids": "sub-h31/nirs/sub-h31_task-unknown_nirs.snirf",
+      "bids": "sub-h31/nirs/sub-h31_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1236,7 +1236,7 @@
       }
     },
     {
-      "bids": "sub-h32/nirs/sub-h32_task-unknown_nirs.snirf",
+      "bids": "sub-h32/nirs/sub-h32_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1285,7 +1285,7 @@
       }
     },
     {
-      "bids": "sub-h4/nirs/sub-h4_task-unknown_nirs.snirf",
+      "bids": "sub-h4/nirs/sub-h4_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1334,7 +1334,7 @@
       }
     },
     {
-      "bids": "sub-h5/nirs/sub-h5_task-unknown_nirs.snirf",
+      "bids": "sub-h5/nirs/sub-h5_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1383,7 +1383,7 @@
       }
     },
     {
-      "bids": "sub-h6/nirs/sub-h6_task-unknown_nirs.snirf",
+      "bids": "sub-h6/nirs/sub-h6_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1432,7 +1432,7 @@
       }
     },
     {
-      "bids": "sub-h7/nirs/sub-h7_task-unknown_nirs.snirf",
+      "bids": "sub-h7/nirs/sub-h7_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1481,7 +1481,7 @@
       }
     },
     {
-      "bids": "sub-h8/nirs/sub-h8_task-unknown_nirs.snirf",
+      "bids": "sub-h8/nirs/sub-h8_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1530,7 +1530,7 @@
       }
     },
     {
-      "bids": "sub-h9/nirs/sub-h9_task-unknown_nirs.snirf",
+      "bids": "sub-h9/nirs/sub-h9_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1579,7 +1579,7 @@
       }
     },
     {
-      "bids": "sub-l1/nirs/sub-l1_task-unknown_nirs.snirf",
+      "bids": "sub-l1/nirs/sub-l1_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1628,7 +1628,7 @@
       }
     },
     {
-      "bids": "sub-l10/nirs/sub-l10_task-unknown_nirs.snirf",
+      "bids": "sub-l10/nirs/sub-l10_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1677,7 +1677,7 @@
       }
     },
     {
-      "bids": "sub-l11/nirs/sub-l11_task-unknown_nirs.snirf",
+      "bids": "sub-l11/nirs/sub-l11_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1726,7 +1726,7 @@
       }
     },
     {
-      "bids": "sub-l12/nirs/sub-l12_task-unknown_nirs.snirf",
+      "bids": "sub-l12/nirs/sub-l12_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1775,7 +1775,7 @@
       }
     },
     {
-      "bids": "sub-l13/nirs/sub-l13_task-unknown_nirs.snirf",
+      "bids": "sub-l13/nirs/sub-l13_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1824,7 +1824,7 @@
       }
     },
     {
-      "bids": "sub-l14/nirs/sub-l14_task-unknown_nirs.snirf",
+      "bids": "sub-l14/nirs/sub-l14_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1873,7 +1873,7 @@
       }
     },
     {
-      "bids": "sub-l15/nirs/sub-l15_task-unknown_nirs.snirf",
+      "bids": "sub-l15/nirs/sub-l15_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1922,7 +1922,7 @@
       }
     },
     {
-      "bids": "sub-l16/nirs/sub-l16_task-unknown_nirs.snirf",
+      "bids": "sub-l16/nirs/sub-l16_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -1971,7 +1971,7 @@
       }
     },
     {
-      "bids": "sub-l17/nirs/sub-l17_task-unknown_nirs.snirf",
+      "bids": "sub-l17/nirs/sub-l17_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2020,7 +2020,7 @@
       }
     },
     {
-      "bids": "sub-l18/nirs/sub-l18_task-unknown_nirs.snirf",
+      "bids": "sub-l18/nirs/sub-l18_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2069,7 +2069,7 @@
       }
     },
     {
-      "bids": "sub-l19/nirs/sub-l19_task-unknown_nirs.snirf",
+      "bids": "sub-l19/nirs/sub-l19_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2118,7 +2118,7 @@
       }
     },
     {
-      "bids": "sub-l2/nirs/sub-l2_task-unknown_nirs.snirf",
+      "bids": "sub-l2/nirs/sub-l2_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2167,7 +2167,7 @@
       }
     },
     {
-      "bids": "sub-l20/nirs/sub-l20_task-unknown_nirs.snirf",
+      "bids": "sub-l20/nirs/sub-l20_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2216,7 +2216,7 @@
       }
     },
     {
-      "bids": "sub-l21/nirs/sub-l21_task-unknown_nirs.snirf",
+      "bids": "sub-l21/nirs/sub-l21_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2265,7 +2265,7 @@
       }
     },
     {
-      "bids": "sub-l22/nirs/sub-l22_task-unknown_nirs.snirf",
+      "bids": "sub-l22/nirs/sub-l22_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2314,7 +2314,7 @@
       }
     },
     {
-      "bids": "sub-l23/nirs/sub-l23_task-unknown_nirs.snirf",
+      "bids": "sub-l23/nirs/sub-l23_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2363,7 +2363,7 @@
       }
     },
     {
-      "bids": "sub-l24/nirs/sub-l24_task-unknown_nirs.snirf",
+      "bids": "sub-l24/nirs/sub-l24_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2412,7 +2412,7 @@
       }
     },
     {
-      "bids": "sub-l25/nirs/sub-l25_task-unknown_nirs.snirf",
+      "bids": "sub-l25/nirs/sub-l25_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2461,7 +2461,7 @@
       }
     },
     {
-      "bids": "sub-l26/nirs/sub-l26_task-unknown_nirs.snirf",
+      "bids": "sub-l26/nirs/sub-l26_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2510,7 +2510,7 @@
       }
     },
     {
-      "bids": "sub-l27/nirs/sub-l27_task-unknown_nirs.snirf",
+      "bids": "sub-l27/nirs/sub-l27_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2559,7 +2559,7 @@
       }
     },
     {
-      "bids": "sub-l28/nirs/sub-l28_task-unknown_nirs.snirf",
+      "bids": "sub-l28/nirs/sub-l28_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2608,7 +2608,7 @@
       }
     },
     {
-      "bids": "sub-l29/nirs/sub-l29_task-unknown_nirs.snirf",
+      "bids": "sub-l29/nirs/sub-l29_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2657,7 +2657,7 @@
       }
     },
     {
-      "bids": "sub-l3/nirs/sub-l3_task-unknown_nirs.snirf",
+      "bids": "sub-l3/nirs/sub-l3_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2706,7 +2706,7 @@
       }
     },
     {
-      "bids": "sub-l30/nirs/sub-l30_task-unknown_nirs.snirf",
+      "bids": "sub-l30/nirs/sub-l30_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2755,7 +2755,7 @@
       }
     },
     {
-      "bids": "sub-l31/nirs/sub-l31_task-unknown_nirs.snirf",
+      "bids": "sub-l31/nirs/sub-l31_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2804,7 +2804,7 @@
       }
     },
     {
-      "bids": "sub-l32/nirs/sub-l32_task-unknown_nirs.snirf",
+      "bids": "sub-l32/nirs/sub-l32_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2853,7 +2853,7 @@
       }
     },
     {
-      "bids": "sub-l4/nirs/sub-l4_task-unknown_nirs.snirf",
+      "bids": "sub-l4/nirs/sub-l4_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2902,7 +2902,7 @@
       }
     },
     {
-      "bids": "sub-l5/nirs/sub-l5_task-unknown_nirs.snirf",
+      "bids": "sub-l5/nirs/sub-l5_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -2951,7 +2951,7 @@
       }
     },
     {
-      "bids": "sub-l6/nirs/sub-l6_task-unknown_nirs.snirf",
+      "bids": "sub-l6/nirs/sub-l6_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -3000,7 +3000,7 @@
       }
     },
     {
-      "bids": "sub-l7/nirs/sub-l7_task-unknown_nirs.snirf",
+      "bids": "sub-l7/nirs/sub-l7_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -3049,7 +3049,7 @@
       }
     },
     {
-      "bids": "sub-l8/nirs/sub-l8_task-unknown_nirs.snirf",
+      "bids": "sub-l8/nirs/sub-l8_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"
@@ -3098,7 +3098,7 @@
       }
     },
     {
-      "bids": "sub-l9/nirs/sub-l9_task-unknown_nirs.snirf",
+      "bids": "sub-l9/nirs/sub-l9_task-observationalfearlearning_nirs.snirf",
       "format": "nirs",
       "src_exts": [
         "nirs"

@@ -27,5 +27,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite ming, xianchao. \"the fNIRS and SCR data of HTA and LTA groups\". https://data.mendeley.com/datasets/ybk48nnr9z, and this NEMAR deposit.",
-  "Version": "1.0.16"
+  "Version": "1.0.17",
+  "EthicsApprovals": [
+    "The study was conducted in accordance with the principles outlined in the Declaration of Helsinki, with approval granted by the Ethics Committee of Sichuan Normal University. Informed consent was obtained from all participants prior to the experiment and they received monetary compensation upon completion."
+  ]
 }
