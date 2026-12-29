@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000705-blue)](https://doi.org/10.82901/nemar.nm000705)
+
 # the fNIRS and SCR data of HTA and LTA groups: fNIRS recordings of 64 university students with high or low trait anxiety during observational fear learning
 
 `the fNIRS and SCR data of HTA and LTA groups` is the title of the source record. HTA and LTA stand for high and low trait anxiety, SCR for skin conductance response. The skin conductance data are not included.
