@@ -1,4 +1,6 @@
-# the fNIRS and SCR data of HTA and LTA groups
+# the fNIRS and SCR data of HTA and LTA groups: fNIRS recordings of 64 university students with high or low trait anxiety during observational fear learning
+
+`the fNIRS and SCR data of HTA and LTA groups` is the title of the source record. HTA and LTA stand for high and low trait anxiety, SCR for skin conductance response. The skin conductance data are not included.
 
 This BIDS-NIRS conversion contains the raw fNIRS recordings from 64 university students who took part in an observational fear learning experiment. It covers the fNIRS portion of the release. The skin conductance recordings (SCR) remain at the source.
 
@@ -29,6 +31,8 @@ The HuiChuang NirsScan system sampled at 11 Hz. The 15 sources and 16 detectors 
 The conversion preserved the intensity matrix and time vector at 11 Hz without filtering or resampling. The 64 continuous recordings total 24.0448 hours. The channel tables use NIRSCWAMPLITUDE with units marked n/a because the source does not specify an intensity unit.
 
 Ten recordings contain nonpositive values in 59 of the 6,144 channel recordings. These 114,190 samples were retained. Check them before applying a logarithmic optical density transform.
+
+23 channel rows are marked `bad` in `*_channels.tsv`, because they carry no usable light for at least half of the recording and show no heartbeat in two tests: all eight pairs of the sources `S7` and `S8` at both wavelengths in `sub-l11`; `S1_D1` and `S7_D1` at both wavelengths and `S2_D1` at 730 nm in `sub-l9`; `S15_D16` at 730 nm in `sub-h1`; and `S1_D6` at 730 nm in `sub-h8`. Four more are as dark but show a heartbeat and stay `good`: `S15_D16` in `sub-h15` and `sub-h31`, `S8_D8` in `sub-h22` and `S12_D12` in `sub-h8`, all at 730 nm. The signals are unchanged.
 
 ## Task and events
 

@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T15:43:04+00:00",
   "dataset_id": "nm000705",
-  "dataset_title": "the fNIRS and SCR data of HTA and LTA groups",
+  "dataset_title": "the fNIRS and SCR data of HTA and LTA groups: fNIRS recordings of 64 university students with high or low trait anxiety during observational fear learning",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",

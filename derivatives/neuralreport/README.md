@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `the fNIRS and SCR data of HTA and LTA groups`.
+Automated signal quality and feasibility summary for `the fNIRS and SCR data of HTA and LTA groups: fNIRS recordings of 64 university students with high or low trait anxiety during observational fear learning`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS
