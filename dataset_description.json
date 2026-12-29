@@ -30,5 +30,6 @@
   "Version": "1.0.19",
   "EthicsApprovals": [
     "The study was conducted in accordance with the principles outlined in the Declaration of Helsinki, with approval granted by the Ethics Committee of Sichuan Normal University. Informed consent was obtained from all participants prior to the experiment and they received monetary compensation upon completion."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000705"
 }
