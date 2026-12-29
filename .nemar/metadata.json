@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "the fNIRS and SCR data of HTA and LTA groups",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 64 university students who took part in an observational fear learning experiment, converted to BIDS-NIRS from a Mendeley Data release. Participants were split into 32 high trait anxiety (HTA) and 32 low trait anxiety (LTA) groups based on questionnaire scores. The data cover fear acquisition by observing a demonstrator and a subsequent direct test; the skin conductance (SCR) recordings are not included.",
-  "methods_description": "fNIRS was recorded with a HuiChuang NirsScan system at 11 Hz using 15 sources and 16 detectors forming 48 source-detector pairs, with intensity channels at 730 nm and 850 nm (96 channels per recording). Original Homer .nirs files were converted to SNIRF without filtering or resampling. The task comprised observational fear acquisition, a 2-minute rest, and a direct test, with 48 trial onsets per participant.",
+  "title": "the fNIRS and SCR data of HTA and LTA groups: fNIRS recordings of 64 university students with high or low trait anxiety during observational fear learning",
+  "description": "This dataset provides raw fNIRS recordings from 64 university students, 32 with high trait anxiety and 32 with low trait anxiety, who took part in an observational fear learning experiment. Data were recorded with a 96-channel continuous-wave system (48 source-detector pairs at 730 and 850 nm) at 11 Hz. The recordings were converted from the Mendeley Data release to BIDS-NIRS (SNIRF) with event markers for the observational acquisition and direct test phases. Skin conductance data from the source release are not included.",
+  "methods_description": "fNIRS was recorded with a HuiChuang NirsScan system at 11 Hz using 15 sources and 16 detectors (48 pairs, 730 and 850 nm, 96 channels). Participants watched a demonstrator during fear acquisition, rested for two minutes, then completed a direct test. Homer .nirs files were converted to SNIRF without filtering or resampling, and channels without usable light were marked bad.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,21 +14,29 @@
       "term": "fNIRS"
     },
     {
-      "term": "observational fear learning"
-    },
-    {
       "term": "trait anxiety"
     },
     {
-      "term": "skin conductance"
+      "term": "observational fear learning"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Anxiety",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
     },
     {
       "term": "Fear",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D005239"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "skin conductance response"
     }
   ],
   "related_identifiers": [
@@ -50,7 +58,7 @@
     {
       "identifier": "10.1016/j.neuroimage.2025.121037",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.17632/ybk48nnr9z.1",
@@ -64,7 +72,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.33 GB (67 files)"
+    "721 MB (65 files)"
   ],
   "formats": [
     ".html",
@@ -77,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cd6f118ab6e2f2e29a3983a8dc576f070121db0cd2aef8ce80bf1af0b1673aec"
+  "source_hash": "3c1546e12e45912fdcbfd669b2b9fa8daadc7f20e06755d11287226f88826758"
 }
